@@ -10,9 +10,9 @@ import sys
 
 LINES = [
     "Name: Slightly Different",
-    "Hook: A one-room platformer where you never get stronger, only stranger.",
-    "Core loop: Cross one room to the exit; each door mutates one rule of the room.",
-    "Why replay: Every run mutates differently, so no two crossings play the same.",
+    "Hook: A one-room platformer where you never get stronger, only stranger: every door you open mutates one rule of the room instead of upgrading you.",
+    "Core loop: In the first 30 seconds you cross a single room to the exit; its three doors each bend one rule (gravity tilts, the floor exists only while you move, your shadow steps first) and you improvise a crossing from whatever the room has become.",
+    "Why replay: No two rooms mutate the same way twice, and mastery means adapting faster, not grinding bigger numbers: a little more different beats a little better, so run 100 still surprises you.",
 ]
 
 
