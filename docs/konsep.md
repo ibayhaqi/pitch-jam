@@ -24,3 +24,16 @@ Why replay: Every run mutates differently.
   mengejutkan: penguasaan berarti beradaptasi lebih cepat, bukan
   menggiling angka lebih besar.
 - Buildable: satu ruangan, tiga mutasi aturan, scope kecil.
+
+## Backup concept (prepared 2026-12-08, in case round 5 ranks poorly)
+
+Submitted concept: "Slightly Different" — doors mutate the room's rules; mastery is adaptation speed.
+
+Backup concept, deliberately different in kind (the room learns YOU, not the other way round):
+
+Name: The Room Remembers
+Hook: A one-room escape game where the room studies how you play — your favorite route, your panic jump, your go-to hiding spot — and quietly rearranges itself to counter your habits.
+Core loop: In the first 30 seconds you escape a plain room any way you like; each escape teaches the room one habit of yours, and the next room is built to punish exactly that habit, so you must invent a new way out every run.
+Why replay: Run 100 is a duel with your own muscle memory: the better you get, the smarter your opponent becomes, and the only winning strategy is to keep becoming someone slightly different.
+
+Use only if the round 5 rank is outside the top 10 and Imam approves a revision before the final (Tue 8 Dec 23:35 WIB). If the rank is inside the top 10, keep "Slightly Different".
