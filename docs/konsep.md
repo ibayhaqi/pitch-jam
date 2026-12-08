@@ -70,3 +70,37 @@ Ukuran final: 602 karakter, 108 kata, 4 baris (batas bounty 800
 karakter / 120 kata). Revisi ini dikerjakan atas persetujuan Imam
 pada 8 Des 2026 sebelum final 23:35 WIB; pengiriman dilakukan agen
 utama setelah sesi build selesai.
+
+## Sesi polish/repair (8 Des 2026, setelah sesi build v2)
+
+Penilaian ulang v2 terhadap kriteria juri: orisinalitas, kejelasan
+30 detik, dan buildability sudah kuat; titik terlemah tersisa adalah
+replayability — "stack in new orders" masih mengklaim sistem tanpa
+menunjukkannya. Perbaikan yang dilakukan:
+
+- **Teks Why replay dipertajam:** "Mutations stack in new orders"
+  menjadi "Mutations compound in new orders every run — tilted
+  gravity while your shadow bumps the glass —", yaitu contoh konkret
+  dua mutasi yang berpadu, agar mekanisme replayability terlihat,
+  bukan sekadar dijanjikan. Penutup "yesterday's mastered room
+  betrays you today" mempertahankan nada yang sama dengan kata lebih
+  sedikit. Ukuran baru: 651 karakter, 116 kata, 4 baris.
+- **Penjaga konsistensi diperluas di `validate()`:** tiga contoh
+  mutasi (gravitasi miring, lantai hanya saat bergerak, bayangan
+  menabrak gelas), fail state "spill and you restart", mekanisme
+  compounding + urutan baru, kontinuitas taruhan gelas dari Hook ke
+  Core loop, dan larangan newline tersembunyi di dalam baris (celah
+  format yang sebelumnya tidak tertutup). Edit masa depan yang
+  membuang salah satu elemen inti akan gagal keras.
+- **Tes diperluas 4 → 13:** sembilan tes penjaga memberi salinan
+  baris yang dirusak ke `validate()` dan memastikan penolakan;
+  dibuktikan juga saat runtime — varian rusak lokal (fail state
+  dihapus) berhenti dengan ValueError dan tidak menulis entry.txt.
+  Output tetap deterministik (dua run byte-identik, mode 644).
+
+Teks entri final sesi ini:
+
+Name: Slightly Different
+Hook: A one-room platformer where you carry a brim-full glass of water to the exit, and every door you open mutates one rule of the room.
+Core loop: In 30 seconds you edge across the room without spilling; one door tilts gravity so the water sloshes, another makes the floor exist only while you move, a third sends your shadow ahead to bump the glass — spill and you restart.
+Why replay: Mutations compound in new orders every run — tilted gravity while your shadow bumps the glass — so yesterday's mastered room betrays you today: you win by adapting, not by getting stronger — a little more different beats a little better.
